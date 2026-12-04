@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Peruse (轻阅) — Support &amp; Documentation</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <style>
+    :root {
+      --bg: #fafafa;
+      --card: #ffffff;
+      --text: #18181b;
+      --muted: #656872;
+      --border: #e6e7ec;
+      --accent: #2563eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 56px 24px 80px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .brand img {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+    }
+    .brand h1 {
+      font-size: 22px;
+      font-weight: 650;
+      margin: 0;
+      letter-spacing: -0.02em;
+    }
+    .brand p {
+      margin: 2px 0 0;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    nav a {
+      font-size: 14px;
+      color: var(--accent);
+      text-decoration: none;
+      margin-left: 18px;
+      font-weight: 500;
+    }
+    nav a:hover { text-decoration: underline; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px 28px;
+      margin-top: 24px;
+    }
+    h2 {
+      font-size: 17px;
+      margin: 0 0 12px;
+      letter-spacing: -0.01em;
+    }
+    p, li {
+      font-size: 14.5px;
+      color: #2e3138;
+    }
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 8px; }
+    code, kbd {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12.5px;
+      background: #f2f4f8;
+      border: 1px solid #e2e5ec;
+      border-radius: 5px;
+      padding: 1px 6px;
+    }
+    .contact-box {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 10px 16px;
+      background: #f4f7ff;
+      border: 1px solid #dbe6ff;
+      border-radius: 9px;
+      font-size: 14.5px;
+    }
+    footer {
+      margin-top: 40px;
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <img src="./favicon.svg" alt="Peruse Icon" />
+        <div>
+          <h1>Peruse · 轻阅</h1>
+          <p>Native Lightweight Code &amp; Markdown Reader for macOS</p>
+        </div>
+      </div>
+      <nav>
+        <a href="./index.html">Support</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <section>
+      <h2>Overview · 产品简介</h2>
+      <p>
+        <strong>Peruse (轻阅)</strong> is an ultra-fast, distraction-free native code and Markdown reader crafted for reading source trees, reviewing code changes, and comparing file history cleanly on macOS.
+      </p>
+      <p>
+        <strong>轻阅（Peruse）</strong>是一款专为阅读而生的 macOS 原生轻量代码与 Markdown 精排阅读工具。界面只保留目录树与内容本身，毫秒级打开项目文件夹，让阅读代码与文档回归专注。
+      </p>
+      <ul>
+        <li><strong>Instant Folder Browsing &amp; Syntax Highlighting</strong>: Low-saturation highlighting across 20+ languages (<kbd>⌘O</kbd> open folder, <kbd>⌘P</kbd> quick file filter).</li>
+        <li><strong>Cross-File Symbol Navigation</strong>: <kbd>⌘</kbd>+Click or <kbd>F12</kbd> on symbols to jump to definitions or inspect project references in-place.</li>
+        <li><strong>Markdown Live Preview &amp; Split View</strong>: Read clean typography, edit inline (<kbd>⌘E</kbd>), or open synchronized dual-pane split view (<kbd>⇧⌘E</kbd>).</li>
+        <li><strong>File Change Timeline</strong>: Inspect clean single-column diffs and restore previous file snapshots effortlessly (<kbd>⌘Y</kbd>).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Frequently Asked Questions · 常见问题</h2>
+      <ul>
+        <li>
+          <strong>How do I restore my Pro purchase on a new Mac? / 换电脑后如何恢复已购 Pro？</strong><br />
+          Open <code>Peruse → Peruse Pro &amp; License…</code> (<code>轻阅 → 轻阅 Pro 与激活…</code>) from the top menu bar and click <strong>Restore Purchases (恢复已购项目)</strong> using the same Apple ID.
+        </li>
+        <li>
+          <strong>Does Peruse upload any of my source code? / 轻阅会上传我的代码文件吗？</strong><br />
+          Never. All file reading, regex searching, symbol indexing, and timeline snapshots run 100% locally on your Mac inside the macOS App Sandbox. See our <a href="./privacy.html">Privacy Policy</a>.
+        </li>
+        <li>
+          <strong>Where can I view all keyboard shortcuts? / 如何查看全部快捷键？</strong><br />
+          Press <kbd>⌘/</kbd> anytime inside the app to open the built-in keyboard shortcut directory.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Technical Support · 技术支持与反馈</h2>
+      <p>
+        If you encounter any issues, have feature requests, or need assistance with your purchase, please email us directly. We typically respond within 24–48 hours.
+      </p>
+      <p>
+        如在使用过程中遇到任何问题、Bug 反馈或内购恢复疑问，欢迎随时发送邮件联系开发者（通常于 24–48 小时内回复）：
+      </p>
+      <div class="contact-box">
+        Email: <a href="mailto:595587926@qq.com">595587926@qq.com</a>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Wenxuan Mai · <a href="./privacy.html">Privacy Policy / 隐私政策</a>
+    </footer>
+  </div>
+</body>
+</html>

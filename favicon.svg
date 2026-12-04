@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="qy-bg" x1="32" y1="2" x2="32" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EEF4FB"/>
+    </linearGradient>
+    <linearGradient id="qy-wing" x1="32" y1="18" x2="32" y2="49" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2B86FF"/>
+      <stop offset="100%" stop-color="#1847D6"/>
+    </linearGradient>
+    <linearGradient id="qy-inner-l" x1="20" y1="15" x2="32" y2="49" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#28E8CA"/>
+      <stop offset="100%" stop-color="#0FA8F0"/>
+    </linearGradient>
+    <linearGradient id="qy-inner-r" x1="44" y1="15" x2="32" y2="49" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3BD6FF"/>
+      <stop offset="100%" stop-color="#1D76FA"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#qy-bg)" stroke="#DCE6F2" stroke-width="1"/>
+  <path d="M32 48.5C28.5 43.2 22.8 40.8 15.2 38.6C12.8 37.9 11.5 36.1 11.5 33.6V21.6C11.5 19.7 13.4 18.5 15.2 19.2L32 25.8V48.5Z" fill="url(#qy-wing)"/>
+  <path d="M32 48.5C35.5 43.2 41.2 40.8 48.8 38.6C51.2 37.9 52.5 36.1 52.5 33.6V21.6C52.5 19.7 50.6 18.5 48.8 19.2L32 25.8V48.5Z" fill="url(#qy-wing)"/>
+  <path d="M32 48.5C30.4 42.5 26.8 38.6 22.8 34.4C21.1 32.6 20.2 30.3 20.2 27.7V17.4C20.2 16.0 21.8 15.3 22.9 16.2C28.2 20.5 31.4 25.7 32 31.2V48.5Z" fill="url(#qy-inner-l)"/>
+  <path d="M32 48.5C33.6 42.5 37.2 38.6 41.2 34.4C42.9 32.6 43.8 30.3 43.8 27.7V17.4C43.8 16.0 42.2 15.3 41.1 16.2C35.8 20.5 32.6 25.7 32 31.2V48.5Z" fill="url(#qy-inner-r)"/>
+</svg>
